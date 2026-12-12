@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select - Dropdown</title>
+</head>
+<body>
+    <form action="/server">
+        <div>
+            Choose your profession : 
+            <select name="profession" id="profession">
+                <option >Select your option</option>
+                <option value="stud" selected >Student</option>
+                <option value="dev">Developer</option>
+            </select>
+            <!-- for selecting dev -->
+            <!-- http://127.0.0.1:5500/server?profession=dev -->
+        
+            <!-- for pre-selecting value -->
+            <!-- http://127.0.0.1:5500/server?profession=stud -->
+        </div>
+        <button>submit</button>
+    </form>
+</body>
+</html>
